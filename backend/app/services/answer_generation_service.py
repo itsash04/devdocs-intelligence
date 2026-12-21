@@ -70,6 +70,7 @@ class AnswerGenerationService:
                 ),
                 "citations": [],
                 "citation_warning": None,
+                "abstained": True,
             }
 
         context_parts = []

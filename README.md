@@ -110,7 +110,7 @@ This is a small initial corpus, not a complete crawl of the documentation websit
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/itsash04/devdocs-intelligence.git
 cd devdocs-intelligence
 ```
 

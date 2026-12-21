@@ -1,0 +1,37 @@
+
+[
+  {
+    "query_id": "postgres_create_database",
+    "question": "How do I create a new PostgreSQL database from the command line?",
+    "relevant_chunk_ids": [
+      "5bc3e5cfea6397db"
+    ]
+  },
+  {
+    "query_id": "fastapi_get_endpoint",
+    "question": "How do I define a GET endpoint in FastAPI?",
+    "relevant_chunk_ids": [
+      "74a6767ee07fc97d",
+      "484d3a610b312d69",
+      "dbe6786ec364adc1"
+    ]
+  },
+  {
+    "query_id": "docker_run_container",
+    "question": "How do I run a container using Docker?",
+    "relevant_chunk_ids": [
+      "f9c0ffef37dfa88d",
+      "062e61c3947a5d11",
+      "ba8b6c13ad702442"
+    ]
+  },
+  {
+    "query_id": "fastapi_create_application",
+    "question": "How do I create a FastAPI application?",
+    "relevant_chunk_ids": [
+      "b99a58cff54d996a",
+      "74a6767ee07fc97d",
+      "aba9a4eb81536865"
+    ]
+  }
+]

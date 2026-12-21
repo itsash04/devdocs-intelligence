@@ -1,0 +1,22 @@
+{
+    "top_k": 5,
+    "query_count": 4,
+    "labeling_note": "Pilot evaluation using manually selected relevant chunk IDs.",
+    "results": {
+        "BM25": {
+            "precision": 0.4,
+            "recall": 0.8333333333333333,
+            "mrr": 1.0
+        },
+        "FAISS": {
+            "precision": 0.30000000000000004,
+            "recall": 0.6666666666666666,
+            "mrr": 0.6458333333333334
+        },
+        "Hybrid RRF": {
+            "precision": 0.4,
+            "recall": 0.8333333333333333,
+            "mrr": 1.0
+        }
+    }
+}

@@ -1,0 +1,35 @@
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
+
+# Downloaded documentation and generated indexes
+data/raw/
+data/processed/
+
+# Model weights and caches
+models/
+.model_cache/
+*.safetensors
+*.pt
+*.pth
+
+# Logs
+*.log

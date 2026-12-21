@@ -241,7 +241,16 @@ The current test suite includes:
 - Request validation tests
 - Abstention-detection tests
 - Technical tokenization tests
+## Application Screenshots
 
+### Dashboard
+![Dashboard](docs/dashboard.png)
+
+### Evidence-grounded answer generation
+![Answer generation](docs/valid.png)
+
+### Unsupported question handling
+![Abstention](docs/invalid.png)
 ## Current Limitations
 
 - The knowledge base contains only three curated documentation pages.
